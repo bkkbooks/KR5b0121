@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0121/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0121/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上方大洞真元妙經圖
+  date: '2015-08-28 23:49:40.194420'
+  source:
+    repository: kanripo
+    path: KR5b0121
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0121_000-HFL.yaml, hash: 'sha256:ac40a1bda3d950bcd32f750e73f59cbd5647155dd6fe011bf2732eb04f9c2710'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0121_000-HFL.markers.yaml, hash: 'sha256:6f870d76e976c991f2c456ea8b975a13a1c92f90323d0552224f5299796c5d3a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0121_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2162
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:56d26986d5dcb117e702cc3e207e3faeb7f8af29f8216ee6a36f1877646c8b85
